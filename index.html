@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yasmin Kahtan — Design Portfolio</title>
+<meta name="description" content="Yasmin Kahtan — third-year design student at IE University. Product, object and identity design.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f4f3f0'/%3E%3Ctext x='16' y='25' font-family='Helvetica,Arial' font-size='30' font-weight='300' text-anchor='middle' fill='%238c1d18'%3E%2A%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,200;14..32,300;14..32,400;14..32,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ─────────── preloader ─────────── -->
+<div class="loader" id="loader">
+  <div class="loader__inner">
+    <div class="loader__name"><span>Yasmin<i class="ast">&#42;</i></span><span>Kahtan</span></div>
+    <div class="loader__meta"><span>Design portfolio</span><span class="loader__count" id="loaderCount">0</span></div>
+  </div>
+  <div class="loader__bar"><i id="loaderBar"></i></div>
+</div>
+
+
+<!-- ─────────── chrome ─────────── -->
+<!-- ─────────── ladybug cursor ─────────── -->
+<div class="bug" id="bug" aria-hidden="true">
+  <svg viewBox="0 0 44 46" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="bugHatch" width="1.75" height="4" patternUnits="userSpaceOnUse">
+        <line x1=".45" y1="0" x2=".45" y2="4" stroke="#efe9df" stroke-width=".55" opacity=".42"/>
+      </pattern>
+    </defs>
+    <g class="bug__legs" stroke="#17120f" stroke-width="1.25" stroke-linecap="round" fill="none">
+      <path d="M10.5 17.5 C7 15 5 12 2.8 9.2"/>
+      <path d="M8 25 C5 25 3.2 24.4 .8 23.6"/>
+      <path d="M10 32.5 C7 35 5.4 37 3.4 39.6"/>
+      <path d="M33.5 17.5 C37 15 39 12 41.2 9.2"/>
+      <path d="M36 25 C39 25 40.8 24.4 43.2 23.6"/>
+      <path d="M34 32.5 C37 35 38.6 37 40.6 39.6"/>
+    </g>
+    <g class="bug__ant" stroke="#17120f" stroke-width="1.2" stroke-linecap="round" fill="#17120f">
+      <path d="M17.6 9 C15.6 5.6 14.4 4 12.8 2.2"/><circle cx="12.4" cy="1.8" r="1.4" stroke="none"/>
+      <path d="M26.4 9 C28.4 5.6 29.6 4 31.2 2.2"/><circle cx="31.6" cy="1.8" r="1.4" stroke="none"/>
+    </g>
+    <ellipse cx="22" cy="26" rx="15.8" ry="15.2" fill="#1c1613"/>
+    <ellipse cx="22" cy="26" rx="15.8" ry="15.2" fill="url(#bugHatch)"/>
+    <rect x="21.15" y="12" width="1.7" height="29" rx=".85" fill="#0d0b09"/>
+    <g fill="#0d0b09">
+      <circle cx="14.6" cy="21.4" r="3.1"/><circle cx="29.4" cy="21.4" r="3.1"/>
+      <circle cx="13.4" cy="29.2" r="2.6"/><circle cx="30.6" cy="29.2" r="2.6"/>
+      <circle cx="17.4" cy="36" r="2.1"/><circle cx="26.6" cy="36" r="2.1"/>
+    </g>
+    <path d="M22 5.6 C15.9 5.6 11.4 9.3 11.4 14.2 C11.4 15.6 11.9 16.6 12.8 17.2 L31.2 17.2 C32.1 16.6 32.6 15.6 32.6 14.2 C32.6 9.3 28.1 5.6 22 5.6 Z" fill="#0d0b09"/>
+    <circle cx="17.2" cy="12.3" r="1.55" fill="#f1efe9"/>
+    <circle cx="26.8" cy="12.3" r="1.55" fill="#f1efe9"/>
+  </svg>
+</div>
+
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav__mark">YK<span>®</span></a>
+  <nav class="nav__links">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav__clock"><span id="clock">—</span> <em>Madrid</em></div>
+  <button class="nav__burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu">
+  <div class="menu__list">
+    <a href="#work"><span>Work</span></a>
+    <a href="#about"><span>About</span></a>
+    <a href="#contact"><span>Contact</span></a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ─────────── hero ─────────── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" id="heroBg"></div>
+
+    <div class="hero__type">
+      <h1 class="hero__title">
+        <span class="line"><span class="word" data-split>Yasmin<i class="ast">&#42;</i></span></span>
+        <span class="line"><span class="word" data-split>Kahtan</span></span>
+      </h1>
+      <div class="hero__sub">
+        <p class="rise">Third-year design student at <em>IE University</em>, Madrid&nbsp;— working across products, objects, and identity.</p>
+        <p class="rise rise--d1 hero__loc">Selected work, 2024&nbsp;—&nbsp;2026</p>
+      </div>
+    </div>
+
+    <!-- portrait -->
+    <div class="hero__stage">
+      <figure class="hero__portrait is-empty" id="heroPortrait">
+        <a class="hero__link" href="#about">
+          <span class="hero__arch">
+            <img src="assets/portrait/yasmin.jpg" alt="Yasmin Kahtan">
+            <span class="hero__ph">
+              <b>Portrait</b>
+              <em>assets/portrait/<br>yasmin.jpg</em>
+            </span>
+          </span>
+          <span class="hero__cap">About</span>
+        </a>
+      </figure>
+    </div>
+
+  </section>
+
+  <!-- ─────────── marquee ─────────── -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marquee1">
+      <span>Product design</span><i>&#42;</i><span>Objects</span><i>&#42;</i><span>Identity</span><i>&#42;</i><span>Ceramics</span><i>&#42;</i><span>Editorial</span><i>&#42;</i><span>Materials</span><i>&#42;</i>
+    </div>
+  </section>
+
+  <!-- ─────────── intro statement ─────────── -->
+  <section class="statement" id="statement">
+    <p class="statement__text" data-lines>
+      I design objects that carry a story — a souvenir that folds a pyramid into a coaster set,
+      a vase that hides a second self inside it, a box that holds itself together without a single screw.
+      My work lives between craft and curiosity.
+    </p>
+    <div class="statement__meta">
+      <div><span class="num" data-count="8">0</span><em>Projects shown</em></div>
+      <div><span class="num" data-count="3">0</span><em>Years at IE</em></div>
+      <div><span class="num" data-count="1">0</span><em>Final show</em></div>
+    </div>
+  </section>
+
+  <!-- ─────────── index list ─────────── -->
+  <section class="index" id="work">
+    <div class="sec-head">
+      <span class="sec-head__id">Works</span>
+      <h2 class="sec-head__title" data-split>Selected work</h2>
+    </div>
+    <ul class="index__list" id="indexList"></ul>
+  </section>
+
+  <!-- ─────────── grid ─────────── -->
+  <section class="grid-sec" id="gallery">
+    <div class="sec-head">
+      <span class="sec-head__id">Gallery</span>
+      <h2 class="sec-head__title" data-split>In pieces</h2>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- ─────────── horizontal expo ─────────── -->
+  <section class="hscroll" id="expo">
+    <div class="hscroll__sticky">
+      <div class="hscroll__track" id="hTrack">
+        <div class="hscroll__intro">
+          <span class="sec-head__id">Final show</span>
+          <h2 class="hscroll__title">On<br>Exhibition</h2>
+          <p>Pieces shown at the IE School of Architecture &amp; Design final exhibition — Souvenir, Crestas and the Vase.</p>
+        </div>
+        <figure class="hslide"><img src="assets/expo/01.jpg" alt="Exhibition wall with posters"><figcaption>Souvenir — poster &amp; set</figcaption></figure>
+        <figure class="hslide"><img src="assets/expo/02.jpg" alt="Exhibition table of objects"><figcaption>Cup, Vase, Interior</figcaption></figure>
+        <figure class="hslide hslide--wide"><img src="assets/expo/03.jpg" alt="Crestas on exhibition table"><figcaption>Crestas — CM Plastik &amp; pine</figcaption></figure>
+        <figure class="hslide"><img src="assets/process/fire.jpg" alt="Material experiment"><figcaption>Material studies</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── about ─────────── -->
+  <section class="about" id="about">
+    <div class="sec-head">
+      <span class="sec-head__id">Profile</span>
+      <h2 class="sec-head__title" data-split>Hello, I'm Yasmin</h2>
+    </div>
+    <div class="about__grid">
+      <figure class="portrait is-empty" id="portrait">
+        <img src="assets/portrait/yasmin.jpg" alt="Yasmin Kahtan">
+        <span class="portrait__ph">
+          <b>Portrait</b>
+          <em>Save a photo as<br>assets/portrait/yasmin.jpg</em>
+        </span>
+        <figcaption>Yasmin Kahtan — Madrid</figcaption>
+      </figure>
+      <div class="about__col">
+        <p data-lines>I'm in my third year of Design at IE University in Madrid. I came to design through making things with my hands, and that hasn't changed — most projects still start as a sketch, then a bad model, then a better one.</p>
+        <p data-lines>I like problems where a material has an opinion. Clay that collapses, plastic sheet that only wants to bend one way, pine that splits if you rush it. The object usually tells you what it wants to be.</p>
+      </div>
+      <div class="about__col">
+        <dl class="about__list">
+          <div><dt>Education</dt><dd>BA Design, IE University — Madrid<br><em>2023 — present</em></dd></div>
+          <div><dt>Focus</dt><dd>Product &amp; object design, identity, material research</dd></div>
+          <div><dt>Tools</dt><dd>Rhino, Illustrator, InDesign, Photoshop, Keyshot, hand modelling, ceramics, laser cutting</dd></div>
+          <div><dt>Languages</dt><dd>English, Arabic, Spanish</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="about__strip">
+      <figure data-par><img src="assets/souvenir/proc-010.jpg" alt="Souvenir process sketches"></figure>
+      <figure data-par><img src="assets/memory/03.jpg" alt="Memory Ground candles"></figure>
+      <figure data-par><img src="assets/regeneration/09.jpg" alt="Capture tower in the landscape"></figure>
+    </div>
+  </section>
+
+  <!-- ─────────── contact ─────────── -->
+  <section class="contact" id="contact">
+    <span class="sec-head__id">Contact</span>
+    <h2 class="contact__big" data-split>Let's make<br>something<i class="ast">&#42;</i></h2>
+    <div class="contact__actions">
+      <a class="btn magnetic" href="mailto:salmansour2006@gmail.com"><span>Email me</span></a>
+      <a class="btn btn--ghost magnetic" href="#top"><span>Back to top</span></a>
+    </div>
+    <footer class="foot">
+      <span>© <i id="year">2026</i> Yasmin Kahtan</span>
+      <span>IE University · Madrid</span>
+      <span>Designed &amp; built with care</span>
+    </footer>
+  </section>
+
+</main>
+
+<!-- ─────────── project overlay ─────────── -->
+<div class="detail" id="detail" aria-hidden="true">
+  <div class="detail__bg"></div>
+  <button class="detail__close" id="detailClose" aria-label="Close"><i></i><i></i></button>
+  <div class="detail__scroll" id="detailScroll">
+    <header class="detail__head">
+      <span class="detail__id" id="dId"></span>
+      <h2 class="detail__title" id="dTitle"></h2>
+      <div class="detail__meta" id="dMeta"></div>
+      <p class="detail__desc" id="dDesc"></p>
+    </header>
+    <div class="detail__gallery" id="dGallery"></div>
+    <div class="detail__next" id="dNext"></div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
